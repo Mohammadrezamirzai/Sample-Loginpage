@@ -2,7 +2,8 @@
 
 A modern, user-friendly authentication system featuring three adorable animated characters that react to user interactions. Built with React, Vite, and Tailwind CSS.
 
-![Project Banner](https://via.placeholder.com/800x400/667eea/ffffff?text=Interactive+Login+System)
+<img width="1366" height="768" alt="Screenshot (43)" src="https://github.com/user-attachments/assets/6cf9eda4-c59e-4cbb-a25b-6c5479dffe7d" />
+
 
 ## ✨ Features
 
@@ -289,4 +290,5 @@ Created with ❤️ by [Your Name]
 ---
 
 Made with React ⚛️ | Animated with CSS 🎨 | Powered by Vite ⚡
+
 
